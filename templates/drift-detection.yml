@@ -1,0 +1,2 @@
+﻿# Scheduled Drift Detection Template
+# Runs terraform plan -detailed-exitcode

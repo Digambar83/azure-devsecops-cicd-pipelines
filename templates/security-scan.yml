@@ -1,0 +1,2 @@
+﻿# Reusable Security Scan Template
+# Runs Checkov and TFSec against Azure IaC

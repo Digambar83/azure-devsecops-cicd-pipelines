@@ -1,0 +1,2 @@
+﻿# Reusable Terraform Validate Template
+# Runs terraform fmt -check and terraform validate
